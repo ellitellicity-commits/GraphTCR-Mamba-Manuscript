@@ -14,7 +14,7 @@
 
 <br>
 
-This repository holds the manuscript, results, and supporting materials for *GraphTCR-Mamba*, a heterogeneous graph framework for predicting T-cell receptor (TCR) to epitope binding. The work was completed during the summer of 2026 in the Department of Computer Science and Mathematics at Algoma University, and has been submitted to PSB for peer review.
+This repository holds the manuscript, results, and supporting materials for *GraphTCR-Mamba*, a heterogeneous graph framework for predicting T-cell receptor (TCR) to epitope binding. The work was completed during the summer of 2026 in the Department of Computer Science and Mathematics at Algoma University, and has been accepted as a poster presentation at PSB 2027.
 
 Ellison Naz and Adam Fan developed the project under the supervision of Dr. Ping Luo, with contributions from Wenjun Lin. 
 

@@ -2,7 +2,7 @@
 
 # GraphTCR-Mamba
 
-![Status](https://img.shields.io/badge/Status-submitted%20to%20PSB-blueviolet)
+![Status](https://img.shields.io/badge/Status-Accepted%20as%20a%20poster%20presentation%20at%20PSB%202027-blueviolet)
 ![Institution](https://img.shields.io/badge/Algoma%20University-CS%20%26%20Math-b30000)
 ![Datasets](https://img.shields.io/badge/Datasets-IEDB%20%7C%20VDJdb%20%7C%20McPAS--TCR-2e8b57)
 ![Model](https://img.shields.io/badge/Model-Graph--Mamba-1e6091)
